@@ -58,6 +58,9 @@ echo: cretated a file quicky and write this was a string in a file readme.md
 
 echo "# IntroToProgramming-DeleteMe2" >> README.md thats the tittled
 git init created a folder
-. everything
+. everything (not target)
+wehn exectued java is a binary code, so target contains all the banary conetem (tranaltions form your code)
+gititnore that is not gonna be uptade
 
+master = Main
  */
