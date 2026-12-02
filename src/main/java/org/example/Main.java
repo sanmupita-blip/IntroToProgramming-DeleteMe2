@@ -7,6 +7,10 @@ public class Main {
 
         Course course = new Course("java");
         System.out.println(course);
+
+        student.registerCourse(course);
+
+        System.out.println(student);        // toString
     }
 }
 
@@ -57,4 +61,18 @@ wehn exectued java is a binary code, so target contains all the banary conetem (
 gititnore that is not gonna be uptade
 
 master = Main
+
+        System.out.println(student); // the code chrass tipically error (Stack)
+        Error is seroius
+
+        need to check the class look like tostring
+        is a vanilla which print the three fields also print a student (print a student to String)
+        infite paradox
+        Stack is a piece memory (So memory contains stack)
+        stack exploited
+
+        Soltuions is to have two toString
+        vinilla version
+        and simplified version
  */
+
